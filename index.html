@@ -1,516 +1,498 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kristal Pandit · Portfolio</title>
-<meta name="description" content="Kristal Pandit: high school graduate, researcher, and builder from Bharatpur, Nepal." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<header class="site-header">
-  <nav class="nav container">
-    <a href="#home" class="logo">Kristal Pandit</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#leadership">Leadership</a></li>
-      <li><a href="#clubs">Clubs</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#community">Community</a></li>
-      <li><a href="#hobbies">Hobbies</a></li>
-      <li><a href="#contact" class="nav-cta">Contact</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main>
-
-  <!-- HERO -->
-  <section id="home" class="hero container">
-    <div class="hero-text reveal">
-      <p class="overline">Bharatpur, Nepal</p>
-      <h1>Kristal&nbsp;Pandit</h1>
-      <p class="hero-tagline">High school graduate, researcher, and builder from Bharatpur, Nepal.</p>
-      <p class="hero-sub">At school, I have started a mathematics club, led student events for
-        more than 2,000 people, worked on robotics projects, and researched the groundwater
-        people in my city drink every day. More recently, through Incubate Nepal, I studied how
-        the use of AI in scientific writing changed after ChatGPT's release.</p>
-      <blockquote class="callout">Most of the things I am proudest of began with the same
-        question: <strong>why doesn't this exist already, and can I help build it?</strong></blockquote>
-      <div class="hero-cta">
-        <a href="#research" class="btn btn-primary">View my research</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#dceeb4" />
+    <title>Kristal Pandit | Bharatpur, Nepal</title>
+    <meta
+      name="description"
+      content="Explore Kristal Pandit’s 8-bit hometown. Visit the research lab, school and family grocery store in Bharatpur, Nepal."
+    />
+    <link rel="icon" href="assets/player.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/jersey-10.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/vt323.woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/art.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <canvas id="landscape" aria-hidden="true"></canvas>
+    <header>
+      <div class="tools">
+        <a href="#help" class="key help" aria-label="How to explore" title="How to explore">?</a>
+        <button
+          type="button"
+          class="key"
+          id="palette"
+          aria-label="Change color palette"
+          title="Change color palette"
+          hidden
+        >
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M4 1h8v1h2v2h1v6h-1v1h-4v2H9v2H4v-1H2v-2H1V5h1V3h2zM5 4v2h2V4zm4-1v2h2V3zm2 4v2h2V7zM3 8v2h2V8z"
+            />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="key"
+          id="sound"
+          aria-label="Sound effects"
+          aria-pressed="false"
+          title="Turn on sound"
+          hidden
+        >
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M0 5h4V4h1V3h1V2h2v12H6v-1H5v-1H4v-1H0z" />
+            <path class="mute" d="M10 5h2v2h1V5h2v2h-1v2h1v2h-2V9h-1v2h-2V9h1V7h-1z" />
+            <path class="loud" d="M10 5h1v1h1v4h-1v1h-1zm2-3h1v1h1v2h1v6h-1v2h-1v1h-1v-2h1V4h-1z" />
+          </svg>
+        </button>
       </div>
-    </div>
-    <div class="hero-photo reveal">
-      <img src="assets/headshot.jpg" alt="Portrait of Kristal Pandit" />
-    </div>
-  </section>
+      <a class="key resume" href="assets/Kristal-Pandit-Resume.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path fill-rule="evenodd" d="M2 0h9v2h2v2h1v12H2zm2 2v12h8V5H9V2zm1 5h6v2H5zm0 4h5v1H5z" />
+        </svg>
+        Résumé <span aria-hidden="true">↗</span>
+      </a>
+    </header>
 
-  <!-- ABOUT -->
-  <section id="about" class="section container reveal">
-    <div class="section-head">
-      <span class="section-num">01</span>
-      <h2>About</h2>
-    </div>
-    <hr class="rule">
-
-    <figure class="section-image">
-      <img src="assets/theme/bharatpur.jpg" alt="View over the Narayani River valley near Bharatpur, Nepal">
-      <figcaption>The Narayani River valley, near Bharatpur.</figcaption>
-    </figure>
-
-    <div class="panel">
-      <div class="panel-main">
-        <p>I am a high school graduate from Bharatpur, Nepal, having studied at Little Flower
-          School through Grade 10 and at Valmiki Shiksha Sadan for Grades 11 and 12.</p>
-        <p>In Grade 9 at Little Flower School, I served as School Captain. Later, at Valmiki
-          Shiksha Sadan, when I realized the school did not have a mathematics club, I started
-          one and organized activities for younger students who wanted to go beyond the regular
-          curriculum.</p>
-        <p>My interests also extend outside the classroom. I led a four-student team that
-          collected and tested groundwater from 20 sites around Bharatpur. The project made
-          something I had taken for granted (the water coming out of people's wells) feel like
-          a real scientific question.</p>
-        <p>In 2026, I joined Incubate Nepal and worked on GPT Quantifiers, a research project
-          studying how signs of AI-assisted writing have changed across academic fields.</p>
-        <p class="lede">I like work where I can start with a question, build something around it,
-          and leave behind something useful.</p>
-      </div>
-      <div class="panel-aside">
-        <div class="fact">
-          <span class="fact-label">Through Grade 10</span>
-          <a href="https://lfschitwan.edu.np/" target="_blank" rel="noopener">Little Flower School ↗</a>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Grades 11–12</span>
-          <a href="https://valmiki.edu.np/" target="_blank" rel="noopener">Valmiki Shiksha Sadan ↗</a>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Based in</span>
-          <span>Bharatpur, Chitwan, Nepal</span>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Cohort</span>
-          <a href="https://www.incubatenepal.com/" target="_blank" rel="noopener">Incubate Nepal, 2026 ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LEADERSHIP -->
-  <section id="leadership" class="section container reveal">
-    <div class="section-head">
-      <span class="section-num">02</span>
-      <h2>School Leadership</h2>
-    </div>
-    <hr class="rule">
-    <div class="panel">
-      <div class="panel-main">
-        <h3 class="role-title">School Captain</h3>
-        <p class="role-sub">Little Flower School · Grade 9</p>
-        <p>Serving as School Captain gave me responsibility for both ordinary student concerns
-          and some unusually large school events.</p>
-        <p>I represented student concerns to teachers and administrators, including issues
-          surrounding the school cafeteria. I also coordinated student volunteers, helped younger
-          students with academic and extracurricular questions, and supported classroom
-          management during school-wide meetings.</p>
-        <p>A few projects became much larger than the normal responsibilities of the position.</p>
-        <p>For Environment Day, I led a three-day effort to identify the trees around our school,
-          document their local and scientific names, and label them around campus.</p>
-        <p>I also helped organize our Parents' Meet, an event held only once every four years.
-          Students took on an unusually large part of running it that year, and our team helped
-          coordinate more than <strong>2,000 parents and students</strong> during the main
-          event.</p>
-        <p class="lede">The experience taught me that leadership at school was often less about
-          being the person speaking on stage and more about making sure hundreds of small things
-          actually got done.</p>
-      </div>
-      <div class="panel-aside">
-        <div class="fact">
-          <span class="fact-label">School</span>
-          <a href="https://lfschitwan.edu.np/" target="_blank" rel="noopener">Little Flower School ↗</a>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Position</span>
-          <span>School Captain</span>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Grade</span>
-          <span>9</span>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Tenure</span>
-          <span>1 year</span>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Parents' Meet</span>
-          <span>2,000+ attendees</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CLUBS -->
-  <section id="clubs" class="section container reveal">
-    <div class="section-head">
-      <span class="section-num">03</span>
-      <h2>Clubs</h2>
-    </div>
-    <hr class="rule">
-    <p class="section-intro">Grades 11–12, Valmiki Shiksha Sadan.</p>
-    <div class="card-grid">
-      <div class="card">
-        <p class="overline">Mathematics Club</p>
-        <h3>Founder &amp; President</h3>
-        <p>Our school had students interested in mathematics competitions, but no organization
-          built around that interest. I started the Mathematics Club to create one.</p>
-        <p>I wanted younger students to discover Olympiad-style mathematics earlier than I had,
-          so we introduced problem-solving sessions, competitions, and activities beyond the
-          regular curriculum.</p>
-        <p class="mini-label">Through the club, I:</p>
-        <ul class="bullet-list">
-          <li>Founded and led the school's first Mathematics Club.</li>
-          <li>Organized Olympiad-style problem-solving activities for younger students.</li>
-          <li>Chaired a district-level Math Meet.</li>
-          <li>Organized an academic quiz for students completing Grade 10.</li>
-          <li>Gave younger members opportunities to organize events and take leadership roles
-            themselves.</li>
-        </ul>
-        <p class="lede-sm">What mattered most to me was creating something that could continue
-          after I graduated.</p>
-      </div>
-      <div class="card">
-        <div class="card-media">
-          <img src="assets/theme/robotics.jpg" alt="An Arduino-based robot control board">
-        </div>
-        <p class="overline">Robotics Club</p>
-        <h3>Board Member</h3>
-        <p>Robotics gave me a chance to turn classroom ideas into physical things that either
-          worked, or very obviously did not.</p>
-        <p>I worked with other students to build robots and sensor-based devices using Arduino
-          and ESP boards. I also helped younger members learn the basics of electronics and
-          programming.</p>
-        <p class="lede-sm">My largest responsibility was co-chairing <strong>Tech Expo 3.0</strong>,
-          a national-level robotics competition hosted by the club.</p>
-      </div>
-      <div class="card">
-        <p class="overline">Nexus</p>
-        <h3>Member</h3>
-        <p>I participated in Nexus, our public-speaking and communication club, and helped
-          organize student competitions including podcast events and <strong>Taleforge</strong>,
-          a district-level interschool drama and storytelling competition.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ACHIEVEMENTS -->
-  <section id="achievements" class="section container reveal">
-    <div class="section-head">
-      <span class="section-num">04</span>
-      <h2>Academic Achievements</h2>
-    </div>
-    <hr class="rule">
-    <div class="box">
-      <ul class="bullet-list bullet-list-wide">
-        <li>Advanced through Nepal's provincial mathematics competition to the Pre-Team Selection
-          Round for the International Mathematical Olympiad.</li>
-        <li>Represented Valmiki Shiksha Sadan at the national-level Science Fest organized by
-          St. Xavier's College.</li>
-        <li>Competed in interschool speech competitions and both Nepali and English poetry
-          competitions over four years.</li>
-        <li>Awarded the Mahatma Gandhi Scholarship (NPR 50,000) for academic excellence.</li>
-        <li>Completed high school tuition-free on a merit scholarship awarded for academic
-          excellence.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- RESEARCH -->
-  <section id="research" class="section container reveal">
-    <div class="section-head">
-      <span class="section-num">05</span>
-      <h2>Research</h2>
-    </div>
-    <hr class="rule">
-
-    <!-- GPT Quantifiers -->
-    <article class="project">
-      <div class="project-head">
-        <div>
-          <p class="overline">Incubate Nepal 2026 · Natural Language Processing</p>
-          <h3>GPT Quantifiers</h3>
-        </div>
-      </div>
-
-      <blockquote class="callout">How much scientific writing appears to have been modified by
-        AI?</blockquote>
-
-      <div class="panel">
-        <div class="panel-main">
-          <p>When people discuss AI-written research, most existing studies focus on repositories
-            such as arXiv and bioRxiv. We wanted to know whether the same pattern appeared in a
-            different part of the research world.</p>
-          <p>Our project studied papers from open-access journals across five fields: Computer
-            Science, Medicine, Education, Business, and History.</p>
-          <p>Using a statistical method developed in earlier research, we estimated how the
-            prevalence of LLM-modified sentences changed from 2022 through 2024.</p>
-          <p>Before trusting the method on real papers, we tested it ourselves. We created
-            mixtures containing known amounts of human and AI-rewritten text and asked whether the
-            estimator could recover the correct percentage. In the range most relevant to our real
-            data, its estimates were within roughly <strong>0.9–1.6 percentage points</strong> of
-            the true value.</p>
-          <p>Then we applied it to the journal data.</p>
-        </div>
-        <div class="panel-aside">
-          <div class="fact">
-            <span class="fact-label">Program</span>
-            <a href="https://www.incubatenepal.com/" target="_blank" rel="noopener">Incubate Nepal, 2026 Cohort ↗</a>
+    <main>
+      <div class="identity">
+        <nav aria-label="Portfolio sections">
+          <a href="#map"
+            ><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 3h1V2h2V1h2v1h3v1h2V2h2V1h2v12h-2v1h-2v1H9v-1H6v-1H4v1H2v1H1zm2 1v8h1v-1h1V3H4v1zm4 0v8h2V5H8V4zm4 1v8h1v-1h1V4h-1v1z"
+              /></svg
+            >Map</a
+          >
+          <a href="#about"
+            ><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M5 1h6v1h1v5h-1v1h-1v1h3v1h1v2h1v3H1v-3h1v-2h1V9h3V8H5V7H4V2h1zm1 3v3h4V4zm-2 7v2h8v-2H9v1H7v-1z"
+              /></svg
+            >About</a
+          >
+          <a href="#research"
+            ><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M5 1h6v2h-1v4h1v1h1v2h1v1h1v3h-1v1H3v-1H2v-3h1v-1h1V8h1V7h1V3H5zm2 2v5H6v2h4V8H9V3zM4 12v1h2v-1zm5-1v1h1v-1z"
+              /></svg
+            >Research</a
+          >
+          <a href="#leadership"
+            ><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M7 1h2v2h1v2h5v2h-1v1h-1v1h-1v2h1v4h-2v-1H9v-1H7v1H5v1H3v-4h1V9H3V8H2V7H1V5h5V3h1zm0 5v1H4v1h1v1h1v2h1v-1h2v1h1V9h1V8h1V7H9V6z"
+              /></svg
+            >Clubs</a
+          >
+          <a href="#hobbies"
+            ><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 7h14v3h-1v2h-2v1h-1v2H5v-2H4v-1H2v-2H1zm2 2v1h1v1h2v-1H5V9zM4 1h1v2H4v1h1v2H3V4H2V3h1V1zm4 0h1v2H8v1h1v2H7V4H6V3h1V1zm4 0h1v2h-1v1h1v2h-2V4h-1V3h1V1z"
+              /></svg
+            >Life</a
+          >
+          <a href="#contact"
+            ><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 2h14v12H1zm2 2v1h1v1h2v1h1v1h2V7h1V6h2V5h1V4zm0 3v5h10V7h-1v1h-2v1H9v1H7V9H6V8H4V7z"
+              /></svg
+            >Contact</a
+          >
+        </nav>
+        <div class="player">
+          <div class="bubble">
+            Namaste! Let me<br />show you around.<span aria-hidden="true"> ♥</span>
           </div>
-          <div class="fact">
-            <span class="fact-label">Fields studied</span>
-            <span>5</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Window</span>
-            <span>2022 – 2024</span>
+          <div class="profile frame">
+            <a href="#about" class="avatar" aria-label="About Kristal">
+              <canvas width="48" height="48" id="portrait" aria-hidden="true"></canvas>
+            </a>
+            <div>
+              <h1>Kristal Pandit</h1>
+              <p>Student researcher</p>
+              <p class="place">
+                <svg viewBox="0 0 12 16" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M3 0h6v1h2v2h1v6h-2v2H9v2H7v2H5v-2H3v-2H2V9H0V3h1V1h2zm1 3v5h4V3z"
+                  /></svg
+                >Bharatpur, Nepal
+              </p>
+            </div>
           </div>
         </div>
       </div>
 
-      <p>The clearest pattern appeared after ChatGPT was released on <strong>November 30,
-        2022</strong>. Estimates rose across all five fields, but at very different rates.</p>
-
-      <p class="mini-label">By March 2024:</p>
-      <div class="bar-chart" role="img" aria-label="Estimated share of AI-modified writing by field, March 2024: Computer Science 28.2%, Business 15.3%, Education 13.5%, Medicine 12.8%, History 5.5%">
-        <div class="bar-row"><span class="bar-name">Computer Science</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">28.2%</span></div>
-        <div class="bar-row"><span class="bar-name">Business</span><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div><span class="bar-value">15.3%</span></div>
-        <div class="bar-row"><span class="bar-name">Education</span><div class="bar-track"><div class="bar-fill" style="width:48%"></div></div><span class="bar-value">13.5%</span></div>
-        <div class="bar-row"><span class="bar-name">Medicine</span><div class="bar-track"><div class="bar-fill" style="width:45%"></div></div><span class="bar-value">12.8%</span></div>
-        <div class="bar-row"><span class="bar-name">History</span><div class="bar-track"><div class="bar-fill" style="width:20%"></div></div><span class="bar-value">5.5%</span></div>
-      </div>
-      <p class="caption">Computer Science showed the strongest estimated shift, while History
-        remained much lower.</p>
-
-      <div class="token-grid">
-        <div class="token-block">
-          <p class="overline">Words that leaned AI</p>
-          <p class="token-list">delves · nuanced · pivotal · intricate · showcasing · interplay ·
-            realm · fostering</p>
+      <div class="screen frame">
+        <div class="screen-title" hidden>
+          <h2 id="title">Bharatpur</h2>
+          <span id="counter" aria-label="Stars collected" aria-live="polite"></span>
+          <a href="#map" id="back" hidden>◀ Map</a>
         </div>
-        <div class="token-block">
-          <p class="overline">Words that leaned human</p>
-          <p class="token-list">because · done · uses · get · lot · know · describe · useful</p>
-        </div>
-      </div>
-      <p class="caption">One thing I found particularly interesting was that AI-associated
-        language was not limited to technical terminology: a small set of words appeared
-        disproportionately often in text estimated to contain more LLM modification.</p>
-
-      <p class="lede">The project made me much more cautious about treating a statistical
-        estimate as an answer by itself. A number is only useful if you understand what
-        assumptions produced it.</p>
-    </article>
-
-    <!-- Groundwater -->
-    <article class="project">
-      <div class="project-head">
-        <div>
-          <p class="overline">Environmental Science · Project Lead</p>
-          <h3>Groundwater Quality in Bharatpur</h3>
-        </div>
-      </div>
-
-      <blockquote class="callout">How safe is the groundwater that families around Bharatpur use
-        every day?</blockquote>
-
-      <figure class="section-image section-image-sm">
-        <img src="assets/theme/watertap.jpg" alt="A community water tap in Nepal">
-      </figure>
-
-      <div class="panel">
-        <div class="panel-main">
-          <p>I led a team of four students, working with two faculty advisers, to collect
-            groundwater samples from 20 locations across Bharatpur Metropolitan City.</p>
-          <p>We tested each sample for pH, arsenic, coliform bacteria, hardness, chloride, iron,
-            and nitrate, using our school laboratory and a professional laboratory for
-            measurements requiring additional equipment.</p>
-          <p>The results surprised us.</p>
-          <p>Half of the samples tested positive for <strong>coliform bacteria</strong>. Thirteen
-            of twenty exceeded our hardness threshold. One location contained
-            <strong>100 ppb of arsenic</strong>, ten times the WHO guideline value of 10 ppb.</p>
-          <p>At the same time, iron and nitrate remained within the relevant limits across all
-            twenty samples.</p>
-          <p class="lede-sm">The project taught me something I had not fully appreciated before:
-            water can look completely normal while still containing something you cannot
-            see.</p>
-          <p>We recommended repeat testing at the highest-risk locations, retesting
-            coliform-positive wells, household treatment where necessary, and a larger study
-            covering different seasons.</p>
-        </div>
-        <div class="panel-aside">
-          <div class="fact">
-            <span class="fact-label">Role</span>
-            <span>Project Lead</span>
+        <section id="map" aria-label="Interactive map of Bharatpur" hidden>
+          <div class="board">
+            <canvas id="village" width="240" height="160" aria-hidden="true"></canvas>
+            <canvas id="walker" width="19" height="21" aria-hidden="true"></canvas>
           </div>
-          <div class="fact">
-            <span class="fact-label">Team</span>
-            <span>4 students, 2 faculty advisers</span>
+          <div class="hint">
+            <p id="guide" aria-live="polite">Tap a building or use the arrows to walk.</p>
+            <div class="pad" aria-label="Walk around town">
+              <button type="button" aria-label="Walk up" data-dir="up">▲</button>
+              <button type="button" aria-label="Walk left" data-dir="left">◀</button>
+              <button type="button" aria-label="Walk down" data-dir="down">▼</button>
+              <button type="button" aria-label="Walk right" data-dir="right">▶</button>
+            </div>
           </div>
-          <div class="fact">
-            <span class="fact-label">Sites tested</span>
-            <span>20</span>
-          </div>
+        </section>
+        <div class="reader" role="region" tabindex="0" aria-labelledby="title">
+          <section id="about" data-title="About me">
+            <article>
+              <img
+                class="headshot"
+                src="assets/headshot.jpg"
+                alt="Kristal Pandit in a suit and red tie"
+              />
+              <h2>Namaste, I’m Kristal.</h2>
+              <p>
+                I’m a high school graduate from Bharatpur, Nepal. I like Olympiad math, building robots
+                and cooking for a crowd.
+              </p>
+              <p>
+                I went to <a href="https://lfschitwan.edu.np/">Little Flower School</a> through Grade 10.
+                In August 2026, I graduated from
+                <a href="https://valmiki.edu.np/">Valmiki Shiksha Sadan</a>, where I studied on a full
+                tuition scholarship.
+              </p>
+              <p>
+                I once spent two days going from well to well in Bharatpur with three classmates. We came
+                back with 20 water samples. Half tested positive for coliform bacteria.
+                <a href="#research">You can read about both my studies in the lab.</a>
+              </p>
+              <a class="link" href="assets/Kristal-Pandit-Resume.pdf" target="_blank" rel="noopener"
+                >View my résumé (PDF) ↗</a
+              >
+            </article>
+            <article id="achievements">
+              <img
+                class="wide"
+                src="assets/theme/bharatpur.jpg"
+                alt="The Narayani River valley near Bharatpur"
+                loading="lazy"
+              />
+              <h3>Academic highlights</h3>
+              <ul>
+                <li>
+                  Qualified for Nepal’s pre-team selection round for the International Mathematical
+                  Olympiad.
+                </li>
+                <li>Received the Mahatma Gandhi Scholarship of NPR 50,000 for academic excellence.</li>
+                <li>Represented my school at the national Science Fest at St. Xavier’s College.</li>
+              </ul>
+            </article>
+          </section>
+          <section id="research" data-title="Research">
+            <article>
+              <p class="eyebrow">Incubate Nepal &nbsp; / &nbsp; 2026</p>
+              <h3>GPT Quantifiers</h3>
+              <p>
+                We tracked signs of AI editing in open-access journals from 2022 to 2024. Our estimates
+                rose in all five fields after ChatGPT came out. Computer science saw the biggest change.
+              </p>
+              <figure class="graphic chart">
+                <figcaption>Estimated share of AI-edited sentences <span>March 2024</span></figcaption>
+                <ul>
+                  <li>Computer science <span style="--amount: 28.2"></span><b>28.2%</b></li>
+                  <li>Business <span style="--amount: 15.3"></span><b>15.3%</b></li>
+                  <li>Education <span style="--amount: 13.5"></span><b>13.5%</b></li>
+                  <li>Medicine <span style="--amount: 12.8"></span><b>12.8%</b></li>
+                  <li>History <span style="--amount: 5.5"></span><b>5.5%</b></li>
+                </ul>
+              </figure>
+              <details>
+                <summary>Research notes</summary>
+                <p>
+                  Before using the model on journal articles, I tested it on three sets of 10,000
+                  sentences. We knew how many sentences in each set had been rewritten by AI. In the range
+                  we expected to see in journals, our estimates came within 0.9 to 1.6 percentage points
+                  of the actual share.
+                </p>
+                <p>
+                  I used Python to count words in computer science abstracts. One word stood out.
+                  <em>Delves</em> appeared nearly 600 times as often in the AI-edited versions as in the
+                  originals.
+                </p>
+                <p>
+                  That difference says something about a collection of papers. A single word can’t tell us
+                  who wrote a particular sentence.
+                </p>
+                <a class="text-link" href="https://www.incubatenepal.com/">Incubate Nepal ↗</a>
+              </details>
+            </article>
+            <article>
+              <p class="eyebrow">Environmental science &nbsp; / &nbsp; 2025</p>
+              <h3>Groundwater in Bharatpur</h3>
+              <p>
+                What’s in the water we draw from our wells? I led a team of four students who collected
+                samples from 20 wells and hand pumps in two days. We found coliform bacteria in 10 samples
+                and shared the results with the families at each site.
+              </p>
+              <figure class="graphic water">
+                <img
+                  src="assets/theme/watertap.jpg"
+                  width="800"
+                  height="600"
+                  alt="A community water tap in Nepal"
+                  loading="lazy"
+                />
+                <figcaption>20 sampling sites <span>Bharatpur, July 2025</span></figcaption>
+              </figure>
+              <details>
+                <summary>Field notes</summary>
+                <p>
+                  Two faculty advisers worked with us. We used the school lab for measurements such as
+                  hardness and chloride, and a professional lab for tests that required more equipment. I
+                  plotted the results to see which sites stood out.
+                </p>
+                <p>
+                  Thirteen samples exceeded our hardness threshold. Four had arsenic levels of at least 10
+                  parts per billion, including one reading of 100. Iron and nitrate stayed within the
+                  limits we used at all 20 sites.
+                </p>
+                <p>
+                  When we distributed filters, we explained what each one could remove. We also
+                  recommended retesting wells where we found coliform bacteria and repeating the study in
+                  different seasons.
+                </p>
+              </details>
+            </article>
+          </section>
+          <section id="leadership" data-title="Clubs &amp; service">
+            <article id="clubs">
+              <h2>At school &amp; in town</h2>
+              <details open>
+                <summary>
+                  <span
+                    >Mathematics Club<small>Founder &amp; president · Valmiki Shiksha Sadan</small></span
+                  >
+                </summary>
+                <p>
+                  I started our school’s first math club and led Olympiad practice sessions. I chaired a
+                  district Math Meet and ran a quiz for students who had just finished Grade 10. Younger
+                  members helped run events so they could take over when I graduated.
+                </p>
+              </details>
+              <details id="community">
+                <summary>
+                  <span
+                    >Bal Sapana Foundation<small>Community work · Chitwan &amp; Kathmandu</small></span
+                  >
+                </summary>
+                <p>
+                  In 2025, I helped friends start Bal Sapana Foundation. I was too young to register it
+                  myself, so I focused on our programs. I led weekly planning meetings for our first one
+                  at Hamro Ghar, which served 17 children.
+                </p>
+                <p>
+                  We visited children’s homes to ask what they needed and raised money for food and school
+                  supplies.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  <span>Robotics Club<small>Board member · Valmiki Shiksha Sadan</small></span>
+                </summary>
+                <div class="robotics">
+                  <img
+                    src="assets/theme/robotics.jpg"
+                    width="115"
+                    height="115"
+                    alt="Arduino robot control board"
+                    loading="lazy"
+                  />
+                  <p>
+                    I built robots and sensor-based devices with Arduino and ESP boards, helped younger
+                    students learn to program them and co-chaired Tech Expo 3.0, a national robotics
+                    competition.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>
+                  <span>School captain<small>Little Flower School · Grade 9</small></span>
+                </summary>
+                <p>
+                  Students in early classes needed breakfast. I took the idea to the principal, and within
+                  a week the cafeteria started serving it.
+                </p>
+                <p>
+                  I also coordinated student volunteers for a Parents’ Meet with more than 2,000
+                  attendees. For Environment Day, our team spent three days labeling every tree on campus
+                  with its local and scientific names.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  <span
+                    >Nexus Club<small
+                      >Public speaking &amp; storytelling · Valmiki Shiksha Sadan</small
+                    ></span
+                  >
+                </summary>
+                <p>
+                  Over four years, I took part in speech competitions and wrote poetry in Nepali and
+                  English. At Nexus, I helped organize podcast competitions and Taleforge, a district
+                  drama and storytelling contest.
+                </p>
+              </details>
+            </article>
+          </section>
+          <section id="hobbies" data-title="Family &amp; food">
+            <article>
+              <div class="reward" hidden>
+                <svg viewBox="0 0 51 30" aria-hidden="true">
+                  <path d="M12 3h2v3h-2v3h-2V6h2zm13-3h2v4h-2v4h-2V4h2zm12 3h2v3h-2v3h-2V6h2z" />
+                  <path
+                    d="M0 19h5v-5h3v-3h5v-2h3v2h4v2h2v-2h2V9h4v2h3v2h3v-2h3V9h3v3h3v3h3v4h5v4h-5v3h-6v3H10v-3H5v-3H0z"
+                  />
+                  <path
+                    fill="var(--c5)"
+                    d="M7 19v-4h3v-2h3v4h2v-5h2v3h2v4zm14 0v-4h3v-2h1v4h2v-5h2v3h2v4zm13 0v-4h2v-2h2v4h2v-3h2v2h2v3zM5 21h41v1H5z"
+                  />
+                  <path fill="var(--c2)" d="M9 24h32v1H9zm6 2h20v1H15z" />
+                </svg>
+                You found all five stars!<br />Here’s some momo for the road.
+              </div>
+              <h2>Our grocery store</h2>
+              <p>
+                When my parents are away, I run our family’s grocery store, serve customers and restock
+                the shelves. On other days, you might find me cooking Nepali food with neighbors for a
+                wedding or a community gathering.
+              </p>
+              <p>
+                Research experiments sometimes fail. Recipes do too, but at least the second kind is
+                edible.
+              </p>
+              <div class="food">
+                <!-- Food photography via Wikimedia Commons contributors, CC BY-SA 4.0. -->
+                <ul id="dishes" aria-label="Nepali dishes">
+                  <li>
+                    <img src="assets/hobbies/momo.jpg" alt="Steamed dumplings" loading="lazy" />Momo
+                  </li>
+                  <li>
+                    <img
+                      src="assets/hobbies/dalbhat.jpg"
+                      alt="Rice and lentils with side dishes"
+                      loading="lazy"
+                    />Dal bhat
+                  </li>
+                  <li>
+                    <img
+                      src="assets/hobbies/selroti.jpg"
+                      alt="Rings of fried rice dough"
+                      loading="lazy"
+                    />Sel roti
+                  </li>
+                  <li>
+                    <img
+                      src="assets/hobbies/chitwantaas.jpg"
+                      alt="Chitwan-style fried meat"
+                      loading="lazy"
+                    />Chitwan taas
+                  </li>
+                  <li>
+                    <img
+                      src="assets/hobbies/khajaset.jpg"
+                      alt="Newari snack platter"
+                      loading="lazy"
+                    />Khaja set
+                  </li>
+                  <li>
+                    <img
+                      src="assets/hobbies/chiyaselroti.jpg"
+                      alt="Milk tea and sel roti"
+                      loading="lazy"
+                    />Chiya &amp; sel roti
+                  </li>
+                  <li>
+                    <img src="assets/hobbies/vegmomo.jpg" alt="Vegetable dumplings" loading="lazy" />Veg
+                    momo
+                  </li>
+                  <li>
+                    <img src="assets/hobbies/khaja.jpg" alt="A beaten rice snack" loading="lazy" />Khaja
+                  </li>
+                </ul>
+                <div class="paging" hidden>
+                  <button type="button" aria-label="Previous dish">◀</button>
+                  <span aria-live="polite"></span>
+                  <button type="button" aria-label="Next dish">▶</button>
+                </div>
+              </div>
+            </article>
+          </section>
+          <section id="contact" data-title="Post office">
+            <article>
+              <h2>Send me a note</h2>
+              <p>
+                I’d love to hear about a research question, a club you’re starting or a project we could
+                work on together.
+              </p>
+              <a class="link email" href="mailto:kristalpandit234@gmail.com"
+                >kristalpandit234@gmail.com</a
+              >
+              <button class="key" type="button" id="copy" hidden>Copy email</button>
+              <p>
+                <a href="https://github.com/kristalpandit" target="_blank" rel="noopener"
+                  >GitHub @kristalpandit ↗</a
+                >
+              </p>
+              <a href="assets/Kristal-Pandit-Resume.pdf" download>Download résumé (PDF)</a>
+            </article>
+          </section>
+          <section id="help" data-title="How to explore">
+            <article>
+              <h2>Welcome to Bharatpur!</h2>
+              <p>
+                Tap a building or use the menu to open a section. The lab holds my research, the school
+                has my clubs, and the shop has a few of my favorite foods.
+              </p>
+              <p>
+                Use the arrow keys or WASD to walk. Stand by a door and press Enter to step inside. Try
+                collecting all five stars along the way.
+              </p>
+              <p>
+                Use ← and → to turn pages. Press Esc to get back to the map. Scroll inside a page to see
+                more.
+              </p>
+              <p>
+                The palette button changes the colors. Sound effects are off until you switch them on.
+              </p>
+              <a href="#map" class="key">Back to town</a>
+            </article>
+          </section>
+        </div>
+        <div id="pager" class="paging" hidden>
+          <button type="button" aria-label="Previous page">◀ Prev</button>
+          <span aria-live="polite"></span>
+          <button type="button" aria-label="Next page">Next ▶</button>
         </div>
       </div>
-    </article>
-  </section>
-
-  <!-- COMMUNITY -->
-  <section id="community" class="section container reveal">
-    <div class="section-head">
-      <span class="section-num">06</span>
-      <h2>Community Work</h2>
-    </div>
-    <hr class="rule">
-    <div class="panel">
-      <div class="panel-main">
-        <h3 class="role-title">Bal Sapana Foundation</h3>
-        <p>In 2025, several friends and I became involved in creating Bal Sapana Foundation, a
-          locally registered effort supporting children from low-income backgrounds.</p>
-        <p>Because I was under the required age, I was not one of the people who formally
-          registered the organization. My involvement has instead been in its activities.</p>
-        <p>We have raised money for children in Chitwan and Kathmandu and visited orphanages to
-          understand what support was actually needed rather than treating fundraising as an
-          abstract exercise.</p>
-        <p class="lede-sm">Balancing this work with school has sometimes limited how much we can
-          do, but I have learned that community work does not always need to begin at a huge
-          scale. It can begin with a few people deciding to consistently show up.</p>
-      </div>
-      <div class="panel-aside">
-        <div class="fact">
-          <span class="fact-label">Founded</span>
-          <span>2025</span>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Status</span>
-          <span>Registered with the nagarpalika</span>
-        </div>
-        <div class="fact">
-          <span class="fact-label">Reach</span>
-          <span>Chitwan &amp; Kathmandu, expanding</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOBBIES -->
-  <section id="hobbies" class="section hobbies-section reveal">
-    <div class="section-head container">
-      <span class="section-num">07</span>
-      <h2>Outside School</h2>
-    </div>
-    <hr class="rule container">
-    <p class="section-intro container">Alongside school, I help manage my family's grocery store.
-      When my parents are away for work, I run the shop and go out to restock supplies, and when
-      they have been sick, I have stepped in to keep it running on my own.</p>
-    <p class="section-intro container">When I am not doing that, or working on a competition,
-      club, or research project, there is a good chance I am cooking. I especially enjoy making
-      Nepali food. Research experiments occasionally fail. Recipes do too, but at least the
-      second kind is edible.</p>
-
-    <!-- Food photography via Wikimedia Commons contributors, CC BY-SA 4.0 (commons.wikimedia.org) -->
-    <div class="marquee-viewport">
-      <div class="marquee-inner">
-        <div class="marquee-row">
-          <div class="marquee-track">
-            <img src="assets/hobbies/dalbhat.jpg" alt="Dal bhat, a Nepali rice and lentil meal" loading="lazy">
-            <img src="assets/hobbies/momo.jpg" alt="A plate of momo dumplings" loading="lazy">
-            <img src="assets/hobbies/khajaset.jpg" alt="A Newari khaja snack platter" loading="lazy">
-            <img src="assets/hobbies/chitwantaas.jpg" alt="Chitwan-style taas, a fried meat dish" loading="lazy">
-            <img src="assets/hobbies/dalbhat.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/momo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khajaset.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chitwantaas.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/dalbhat.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/momo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khajaset.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chitwantaas.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/dalbhat.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/momo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khajaset.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chitwantaas.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/dalbhat.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/momo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khajaset.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chitwantaas.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/dalbhat.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/momo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khajaset.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chitwantaas.jpg" alt="" loading="lazy">
-          </div>
-        </div>
-        <div class="marquee-row marquee-row-reverse">
-          <div class="marquee-track">
-            <img src="assets/hobbies/vegmomo.jpg" alt="A plate of vegetable momo" loading="lazy">
-            <img src="assets/hobbies/selroti.jpg" alt="Sel roti, a Nepali rice doughnut" loading="lazy">
-            <img src="assets/hobbies/khaja.jpg" alt="A Nepali beaten-rice snack mix" loading="lazy">
-            <img src="assets/hobbies/chiyaselroti.jpg" alt="Chiya (milk tea) with sel roti" loading="lazy">
-            <img src="assets/hobbies/vegmomo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/selroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khaja.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chiyaselroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/vegmomo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/selroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khaja.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chiyaselroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/vegmomo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/selroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khaja.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chiyaselroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/vegmomo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/selroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khaja.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chiyaselroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/vegmomo.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/selroti.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/khaja.jpg" alt="" loading="lazy">
-            <img src="assets/hobbies/chiyaselroti.jpg" alt="" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section container reveal contact-section">
-    <div class="section-head">
-      <span class="section-num">08</span>
-      <h2>Get in Touch</h2>
-    </div>
-    <hr class="rule">
-    <p class="contact-lead">Whether it's about a research collaboration, a club idea, or the
-      foundation, I'd love to hear from you.</p>
-    <a class="btn btn-primary btn-large" href="mailto:kristalpandit234@gmail.com">kristalpandit234@gmail.com</a>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <span>© <span id="year"></span> Kristal Pandit</span>
-    <a href="https://valmiki.edu.np/" target="_blank" rel="noopener">Valmiki Shiksha Sadan ↗</a>
-  </div>
-</footer>
-
-<script src="js/main.js"></script>
-</body>
+    </main>
+    <p id="notification" role="status"></p>
+    <noscript
+      >Use the section links above to read the portfolio. Enable JavaScript to explore the town.</noscript
+    >
+  </body>
 </html>
